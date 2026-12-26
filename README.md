@@ -1,8 +1,13 @@
 ### Holdfast
 
-Security for AI agents that hold crypto.
+See what you're really signing.
 
-- **[holdfast](https://github.com/HoldFastDev/holdfast)**: a transaction firewall. It decodes, simulates and checks every transaction before it is signed, and the agent never holds the key.
-- **[agent-wallet-bench](https://github.com/HoldFastDev/agent-wallet-bench)**: an open benchmark of whether an agent's wallet can be talked into losing money. Run it against any product, including ours.
+Bybit, WazirX and Radiant lost about $1.7 billion to signatures that weren't what they looked like. Paste a Safe link, and Holdfast shows who gets paid, who gains power, and what it can't tell.
 
-[Website](https://holdfastdev.github.io/holdfast/) · [X](https://x.com/HoldfastDev) · Security reports: private reporting on each repo
+- [Check a transaction](https://holdfastdev.github.io/holdfast/guard/): free, no account, never a key
+- [What those three really signed](https://holdfastdev.github.io/holdfast/incidents/)
+- [For wallets and exchanges](https://holdfastdev.github.io/holdfast/for-wallets/): one function for your signing screen
+- [holdfast](https://github.com/HoldFastDev/holdfast): all of the code, and how it was tested
+- [agent-wallet-bench](https://github.com/HoldFastDev/agent-wallet-bench): can an AI agent's wallet be talked into losing money?
+
+[Website](https://holdfastdev.github.io/holdfast/) · [X](https://x.com/HoldfastDev)
